@@ -19,6 +19,7 @@
                     <li><a href="/#property-listing">Visual Gallery</a></li>
                     <li><a href="/#pricing">Plot Pricing</a></li>
                     <li><a href="blog">Blog</a></li>
+                    <li><a href="privacy-policy">Privacy Policy</a></li>
                 </ul>
             </div>
             <div class="footer-links">

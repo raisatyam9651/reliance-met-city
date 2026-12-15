@@ -10,7 +10,7 @@
     <link rel="icon" type="image/webp" href="assets/icon.jpg">
     <meta name="description"
         content="Invest in high-growth commercial plots at Model Economic Township. Ideal for SCO, retail hubs, and office spaces with massive footfall potential.">
-    <link rel="canonical" href="https://reliancecityplots.in/commercial-plots" />
+    <link rel="canonical" href="https://anshrealestate.in/commercial-plots" />
     
     <link rel="stylesheet" href="style.css?v=3.0">
     <link rel="stylesheet" href="responsive.css?v=3.0">
@@ -165,7 +165,7 @@
                         <form class="modern-form-ui" action="send-mail.php" method="POST">
                             <!-- FormSubmit Settings -->
                             <input type="hidden" name="_subject" value="New Inquiry: Commercial Plots Page">
-                        <input type="hidden" name="_next" value="https://reliancecityplots.in/thank-you">
+                        <input type="hidden" name="_next" value="https://anshrealestate.in/thank-you">
                             <input type="hidden" name="_template" value="table">
                             <input type="text" name="_honey" style="display:none">
 

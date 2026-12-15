@@ -9,7 +9,7 @@
     <link rel="icon" type="image/webp" href="assets/icon.jpg">
     <meta name="description"
         content="Read the latest news, updates, and investment insights.">
-    <link rel="canonical" href="https://reliancecityplots.in/blog" />
+    <link rel="canonical" href="https://anshrealestate.in/blog" />
     
     <link rel="stylesheet" href="style.css?v=3.0">
     <link rel="stylesheet" href="responsive.css?v=3.0">
@@ -139,7 +139,7 @@
                         <div class="blog-content">
                             <div class="blog-meta">
                                 <span class="blog-tag">Investment Guide</span>
-                                <span>21 October, 2026</span>
+                                <span>14 December, 2025</span>
                             </div>
                             <h2 class="blog-title"><a href="is-it-good-to-invest-in-reliance-met-city" style="color: inherit; text-decoration: none;">Is it good to invest in Reliance MET City?</a></h2>
                             <p class="blog-excerpt">Comprehensive financial analysis exploring ROI potential, industrial growth, KMP connectivity, and buyer considerations for long-term real estate returns.</p>

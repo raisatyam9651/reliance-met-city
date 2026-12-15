@@ -28,7 +28,7 @@ $redirectUrls = [
 ];
 
 if (in_array($path, $redirectUrls, true)) {
-    header("Location: https://reliancecityplots.in/blog/", true, 301);
+    header("Location: https://anshrealestate.in/blog/", true, 301);
     exit;
 }
 

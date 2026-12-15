@@ -6,21 +6,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <!-- SEO Meta Tags -->
-    <title>Reliance MET City Jhajjar | Residential Plots- 7450053004</title>
+    <title>Reliance MET City Jhajjar | Ansh Real Estate - 7450053004</title>
     <link rel="icon" type="image/webp" href="assets/icon.jpg">
     <meta name="description"
-        content="Discover premium residential, industrial & commercial plots at Reliance MET City Jhajjar by Reliance Industries. RERA approved freehold land in Delhi NCR.">
+        content="Explore RERA-approved residential, industrial & commercial plots in Reliance MET City Jhajjar with Ansh Real Estate, your trusted property advisor in Delhi NCR.">
     <meta name="keywords"
-        content="Reliance MET City Jhajjar, MET City Residential Plots, Model Economic Township Jhajjar, Reliance Smart City Haryana, MET City Industrial Plots, Commercial Plots Jhajjar, Reliance MET Plots Price">
+        content="Ansh Real Estate, Reliance MET City Jhajjar, MET City Residential Plots, Model Economic Township Jhajjar, Reliance Smart City Haryana, MET City Industrial Plots, Commercial Plots Jhajjar, Reliance MET Plots Price">
         
     <meta name="robots" content="index, follow">   
-    <link rel="canonical" href="https://reliancecityplots.in/" />
+    <link rel="canonical" href="https://anshrealestate.in/" />
 
     <!-- Open Graph Tags -->
-    <meta property="og:title" content="Reliance MET City Jhajjar | Residential Plots- 7450053004">
-    <meta property="og:description" content="Discover premium residential, industrial & commercial plots at Reliance MET City Jhajjar by Reliance Industries. RERA approved freehold land in Delhi NCR.">
+    <meta property="og:title" content="Reliance MET City Jhajjar | Ansh Real Estate - 7450053004">
+    <meta property="og:description" content="Explore RERA-approved residential, industrial & commercial plots in Reliance MET City Jhajjar with Ansh Real Estate, your trusted property advisor in Delhi NCR.">
     <meta property="og:image" content="assets/banner.webp">
-    <meta property="og:url" content="https://reliancecityplots.in/">
+    <meta property="og:url" content="https://anshrealestate.in/">
     <meta name="google-site-verification" content="ruzswdQ7LWlD3lDA7YC_bbxMFgvGiA2sHMUxkytsVgI" />
 
     <!-- Schema.org for Real Estate & FAQ -->
@@ -28,10 +28,10 @@
 {
   "@context": "https://schema.org",
   "@type": "RealEstateAgent",
-  "name": "Reliance MET City",
-  "image": "https://reliancecityplots.in/assets/logo.webp",
-  "@id": "https://reliancecityplots.in/#realestateagent",
-  "url": "https://reliancecityplots.in/",
+  "name": "Ansh Real Estate - Reliance MET City",
+  "image": "https://anshrealestate.in/assets/logo.webp",
+  "@id": "https://anshrealestate.in/#realestateagent",
+  "url": "https://anshrealestate.in/",
   "telephone": "+91 7450053004",
   "address": {
     "@type": "PostalAddress",
@@ -68,7 +68,7 @@
   "@context": "https://schema.org/",
   "@type": "WebSite",
   "name": "Reliance MET City Jhajjar",
-  "url": "https://reliancecityplots.in/"
+  "url": "https://anshrealestate.in/"
 }
 </script>
 
@@ -157,9 +157,9 @@
             <div class="hero-bg-parallax"></div>
             <div class="container hero-grid">
                 <div class="hero-content reveal">
-                    <span class="luxury-badge">RERA Approved • 8,250 Acres Mega Township</span>
+                    <span class="luxury-badge">Ansh Real Estate • RERA Approved 8,250 Acres Township</span>
                     <h1>Invest in <span class="gold-text">Reliance MET City</span> Jhajjar</h1>
-                    <p>Prime Residential, Industrial & Commercial freehold plots in Delhi NCR's fastest-growing smart township. Developed by Reliance Industries with plug-and-play world-class infrastructure and immediate registry.</p>
+                    <p>Explore prime Residential, Industrial & Commercial freehold plots in Delhi NCR's fastest-growing smart township with <strong>Ansh Real Estate</strong>—offering verified inventory, transparent pricing, and immediate registry.</p>
                     <a href="#pricing" class="btn-gold">Explore Plot Sizes</a>
                 </div>
 
@@ -168,11 +168,11 @@
                         method="POST">
                         <!-- FormSubmit Settings -->
                         <input type="hidden" name="_subject" value="New Inquiry - Met Jhajjar Plots">
-                        <input type="hidden" name="_next" value="https://reliancecityplots.in/thank-you">
+                        <input type="hidden" name="_next" value="https://anshrealestate.in/thank-you">
                         <input type="hidden" name="_template" value="table">
                         <input type="hidden" name="_captcha" value="false">
 
-                        <h3>Schedule Your Private Site Tour</h3>
+                        <h3>Book a Site Tour with Ansh Real Estate</h3>
 
                         <div class="input-group">
                             <input type="text" name="name" placeholder="Full Name" required>
@@ -203,13 +203,13 @@
                 <!-- Top Grid: Overview & Image -->
                 <div class="about-top-grid">
                     <div class="about-content reveal">
-                        <div class="about-breadcrumb">[<span>Overview</span>]</div>
+                        <div class="about-breadcrumb">[<span>Ansh Real Estate • Overview</span>]</div>
                         <h2 class="about-main-title"> About <span class="gold-text"> Reliance MET City</span> <br></h2>
                         <p class="about-overview-text">
                             Reliance MET City Jhajjar (Model Economic Township) is North India's premier integrated greenfield smart city spanning over 8,250 acres in Haryana. Conceived and developed by <a href="https://en.wikipedia.org/wiki/Reliance_Industries" target="_blank" rel="noopener noreferrer">Reliance Industries Limited</a>, this visionary township blends global industrial powerhouses, commercial business districts, and tranquil residential sectors into a master-planned urban ecosystem.
                         </p>
                         <p class="about-overview-text" style="margin-top: 20px;">
-                            Engineered to set a new global benchmark for smart infrastructure, Reliance MET City features underground 220kV power distribution, 24/7 dedicated water supply, wide multi-lane arterial roads, and extensive green open zones. Strategically positioned along the KMP Expressway with seamless access to Gurugram, Dwarka Expressway, and IGI Airport, it provides homeowners and enterprises with unprecedented growth potential and enduring asset value.
+                            As your dedicated real estate partner, <strong>Ansh Real Estate</strong> helps homebuyers, investors, and enterprises secure the right residential, industrial, and commercial plots across Reliance MET City. From curated site visits and sector comparisons to transparent pricing and end-to-end registry assistance, we ensure a smooth, trustworthy buying experience backed by underground 220kV power, 24/7 water supply, and seamless KMP &amp; Dwarka Expressway connectivity.
                         </p>
                         <div class="about-cta-wrapper" style="margin-top: 30px;">
                             <a href="about-us" class="btn-gold-sm">Know More</a>
@@ -226,12 +226,6 @@
                     </div>
                 </div>
 
-                <!-- Middle Section: Impact Text (Residential) -->
-                <div class="impact-text-wrapper reveal">
-                    <h3 class="impact-text">
-                        <span class="text-grey">Own a prime plot in Delhi NCR's most prestigious smart city.</span> From bespoke residential enclaves to world-class industrial hubs, invest in unmatched growth and peace of mind.
-                    </h3>
-                </div>
 
                 <!-- Bottom Section: Stats -->
                 <div class="new-stats-row reveal">
@@ -552,7 +546,7 @@
             <div class="container">
                 <div class="section-heading text-center" style="margin-bottom: 20px;">
                     <!--<span class="luxury-badge">Investment Highlights</span>-->
-                    <h2>Why Choose <span class="gold-text">Reliance MET City?</span></h2>
+                    <h2>Why Choose <span class="gold-text">Ansh Real Estate</span> for Reliance Met City Plots?</h2>
                     <div class="gold-underline"></div>
                 </div>
 
@@ -560,34 +554,34 @@
                     <div class="why-choose-left">
                         <!-- Card 1 -->
                         <div class="choose-card reveal">
-                            <div class="choose-icon-box teal">🗺️</div>
+                            <div class="choose-icon-box teal">🏘️</div>
                             <div class="choose-content">
-                                <h3>Strategic Tri-Corridor Location</h3>
-                                <p>Directly connected to KMP Expressway, Dwarka Expressway, and NH-48. Enjoy swift 20-minute access to Gurugram and under 45 minutes to IGI Airport Delhi.</p>
+                                <h3>Verified MET City Inventory &amp; Best Deals</h3>
+                                <p>Access curated residential, industrial, and commercial SCO plot options across prime Reliance MET City sectors, matched to your exact size, budget, and location goals.</p>
                             </div>
                         </div>
                         <!-- Card 2 -->
                         <div class="choose-card reveal">
-                            <div class="choose-icon-box purple">🏢️</div>
+                            <div class="choose-icon-box purple">📄</div>
                             <div class="choose-content">
-                                <h3>Reliance Trust & 100% Clear Titles</h3>
-                                <p>Backed by Reliance Industries Limited. Fully HRERA-approved development featuring freehold registry, transparent documentation, and approved bank loan facilities.</p>
+                                <h3>100% Transparent Pricing &amp; Documentation</h3>
+                                <p>No hidden charges or guesswork. Ansh Real Estate provides clear rate breakdowns, HRERA-verified paperwork, and complete due diligence for secure freehold registry.</p>
                             </div>
                         </div>
                         <!-- Card 3 -->
                         <div class="choose-card reveal">
-                            <div class="choose-icon-box red">⚡</div>
+                            <div class="choose-icon-box red">📍</div>
                             <div class="choose-content">
-                                <h3>Plug-and-Play Smart Infrastructure</h3>
-                                <p>Engineered with underground 220kV power substations, round-the-clock water filtration, optical fiber connectivity, and storm-water drainage for zero-downtime living.</p>
+                                <h3>Guided Site Visits &amp; Local Expertise</h3>
+                                <p>Experience personalized on-ground tours of Reliance MET City sectors with local specialists who know road widths, park-facing plots, and upcoming infrastructure.</p>
                             </div>
                         </div>
                         <!-- Card 4 -->
                         <div class="choose-card reveal">
-                            <div class="choose-icon-box green">✈️</div>
+                            <div class="choose-icon-box green">🤝</div>
                             <div class="choose-content">
-                                <h3>High Capital Appreciation Hub</h3>
-                                <p>Surrounded by over 500+ global brands and the Japanese Industrial Township (JIT), ensuring high rental yields, job creation, and exponential land valuation growth.</p>
+                                <h3>End-to-End Registry &amp; Investment Support</h3>
+                                <p>From shortlisting and bank loan coordination to final possession and long-term appreciation guidance, Ansh Real Estate supports you at every step.</p>
                             </div>
                         </div>
                     </div>
@@ -631,7 +625,7 @@
                     <div class="connect-card">
                         <div class="connect-badge">5 Mins</div>
                         <div class="connect-icon"><i class="fas fa-train"></i></div>
-                        <h3>Farrukhnagar Railway</h3>
+                        <h3>Farrukhnagar Railway Station</h3>
                         <p>Close access to regional rail networks supporting both passenger commutes and cargo transport.</p>
                     </div>
 
@@ -877,14 +871,13 @@
                 </div>
                 <h2 class="text-center">Our Client <span class="gold-text">Stories</span></h2>
                 <p class="testimonials-subtitle">
-                    Don't just take our word for it. Explore the experiences of our valued clients and their journey
-                    with us.
+                    Don't just take our word for it. Explore the experiences of clients who invested in Reliance MET City with Ansh Real Estate.
                 </p>
 
                 <div class="avatar-floating-container">
                     <div class="floating-avatar avatar-1 active" data-name="Priya Mehta"
                         
-                        data-quote="I recently purchased a residential plot here and had a smooth experience from start to finish. The team explained pricing, documentation, and development plans clearly. The township layout looks organized, and I feel confident about my long-term investment decision.">
+                        data-quote="I recently purchased a residential plot here through Ansh Real Estate and had a smooth experience from start to finish. Their team explained pricing, documentation, and development plans clearly. The township layout looks organized, and I feel confident about my long-term investment decision.">
                         <img src="https://i.pravatar.cc/150?u=1" alt="Client1">
                     </div>
                     <div class="floating-avatar avatar-2" data-name="Amit Verma" 
@@ -919,7 +912,7 @@
                     <h4 id="main-testimonial-name">Priya Mehta</h4>
                     <span id="main-testimonial-email" class="client-email"></span>
                     <p id="main-testimonial-quote" class="testimonial-quote-text">
-                        "I recently purchased a residential plot here and had a smooth experience from start to finish. The team explained pricing, documentation, and development plans clearly. The township layout looks organized, and I feel confident about my long-term investment decision."
+                        "I recently purchased a residential plot here through Ansh Real Estate and had a smooth experience from start to finish. Their team explained pricing, documentation, and development plans clearly. The township layout looks organized, and I feel confident about my long-term investment decision."
                     </p>
 
                     <div class="gmb-button-wrapper">
@@ -1079,7 +1072,7 @@
             <div class="container">
                 <div class="section-heading text-center" style="margin-bottom: 20px;">
                     <span class="luxury-badge">Inquiry</span>
-                    <h2>Get in Touch with <span class="gold-text">Experts</span></h2>
+                    <h2>Get in Touch with <span class="gold-text">Ansh Real Estate</span></h2>
                     <div class="gold-underline"></div>
                 </div>
                 <div class="contact-card-modern reveal">
@@ -1095,7 +1088,7 @@
                         </div>
                         <div class="office-info-row">
                             <div class="office-col">
-                                <h4>Our Office</h4>
+                                <h4>Ansh Real Estate Office</h4>
                                 <p>Sector 8, Met City, Yakubpur to Badli road, Jhajjar (Haryana), 124105</p>
                             </div>
                             <div class="office-col">
@@ -1112,7 +1105,7 @@
                         <form class="modern-form-ui" action="send-mail.php" method="POST">
                             <!-- FormSubmit Settings -->
                             <input type="hidden" name="_subject" value="New Inquiry: Home Contact Form">
-                        <input type="hidden" name="_next" value="https://reliancecityplots.in/thank-you">
+                        <input type="hidden" name="_next" value="https://anshrealestate.in/thank-you">
                             <input type="hidden" name="_template" value="table">
                             <input type="text" name="_honey" style="display:none">
 
